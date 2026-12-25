@@ -1,7 +1,19 @@
-# Get-CPU-Temperature-Script
-This script sends automated alerts of high CPU temps.
+# Get CPU Temperature Script
+A Windows CPU temperature monitoring utility built with PowerShell and Batch scripting. Uses Windows Management Instrumentation (WMI) to retrieve thermal-zone readings and provide alerts when temperatures exceed a specified threshold.
 
-Script Analysis: Get CPU Temperature: Knowing CPU temperature is really important for making sure your device is ‘healthy’. High CPU temps can cause a lot of damage to the device. This script sends automated alerts of high CPU temps. It gets the CPU temperature from WMI Class MsAcpi_ThermalZoneTemperature.
+## Overview
+Monitoring system temperatures can help identify potential overheating issues. This project demonstrates how PowerShell can interact with Windows system management interfaces to retrieve hardware-related information.
 
----
-Uses Powershell & Batch
+## Features
+- Retrieves thermal-zone temperature readings through WMI.
+- Uses PowerShell for system information retrieval.
+- Supports automated temperature alerts.
+- Uses Batch scripting to launch the monitoring script.
+
+## Technologies
+- PowerShell
+- Windows Management Instrumentation (WMI)
+- Batch scripting
+
+## Compatibility
+Designed for Windows systems with compatible WMI thermal-zone support.
